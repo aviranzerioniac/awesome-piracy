@@ -1346,6 +1346,7 @@ premium services
 - [TitaniumTV](http://titaniumtv.xyz/) Terrarium clone
 - [TVZion](https://tvzionapp.live/)
 - [UnlockMyTV](https://unlockmytv.com/) Cinema clone ad-free
+- [FocusTV](https://FocusTV.online/) Live TV and Sports
 
 ### Torrent Apps
 - [Transdrone](https://play.google.com/store/apps/details?id=org.transdroid.lite) Transdrone allows you to manage the torrents you run on your home server or seedbox.
